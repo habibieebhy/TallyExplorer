@@ -1,0 +1,9 @@
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net48/win-x64/TallyExplorer.exe.config
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net48/win-x64/TallyExplorer.exe
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net48/win-x64/TallyExplorer.pdb
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net48/win-x64/TallyExplorer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net48/win-x64/TallyExplorer.AssemblyInfoInputs.cache
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net48/win-x64/TallyExplorer.AssemblyInfo.cs
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net48/win-x64/TallyExplorer.csproj.CoreCompileInputs.cache
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net48/win-x64/TallyExplorer.exe
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net48/win-x64/TallyExplorer.pdb

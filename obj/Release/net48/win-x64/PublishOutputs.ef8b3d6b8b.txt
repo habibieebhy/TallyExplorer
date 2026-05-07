@@ -1,0 +1,3 @@
+/Users/zaheerabbas/TallyExplorer/bin/Release/net48/win-x64/publish/TallyExplorer.exe
+/Users/zaheerabbas/TallyExplorer/bin/Release/net48/win-x64/publish/TallyExplorer.exe.config
+/Users/zaheerabbas/TallyExplorer/bin/Release/net48/win-x64/publish/TallyExplorer.pdb

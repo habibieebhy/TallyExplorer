@@ -1,0 +1,14 @@
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net8.0/TallyExplorer
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net8.0/TallyExplorer.deps.json
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net8.0/TallyExplorer.runtimeconfig.json
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net8.0/TallyExplorer.dll
+/Users/zaheerabbas/TallyExplorer/bin/Debug/net8.0/TallyExplorer.pdb
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.AssemblyInfoInputs.cache
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.AssemblyInfo.cs
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.csproj.CoreCompileInputs.cache
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.dll
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/refint/TallyExplorer.dll
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.pdb
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/TallyExplorer.genruntimeconfig.cache
+/Users/zaheerabbas/TallyExplorer/obj/Debug/net8.0/ref/TallyExplorer.dll

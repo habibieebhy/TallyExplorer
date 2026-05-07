@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/zaheerabbas/TallyExplorer/TallyExplorer.csproj": {}
+  },
+  "projects": {
+    "/Users/zaheerabbas/TallyExplorer/TallyExplorer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/zaheerabbas/TallyExplorer/TallyExplorer.csproj",
+        "projectName": "TallyExplorer",
+        "projectPath": "/Users/zaheerabbas/TallyExplorer/TallyExplorer.csproj",
+        "packagesPath": "/Users/zaheerabbas/.nuget/packages/",
+        "outputPath": "/Users/zaheerabbas/TallyExplorer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/zaheerabbas/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            },
+            "System.Net.Http": {
+              "target": "Package",
+              "version": "[4.3.4, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.420/RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

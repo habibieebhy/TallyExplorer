@@ -8,3 +8,4 @@
 /Users/zaheerabbas/TallyExplorer/obj/Release/net48/win-x64/TallyExplorer.exe
 /Users/zaheerabbas/TallyExplorer/obj/Release/net48/win-x64/TallyExplorer.pdb
 /Users/zaheerabbas/TallyExplorer/obj/Release/net48/win-x64/TallyExplorer.csproj.AssemblyReference.cache
+/Users/zaheerabbas/TallyExplorer/obj/Release/net48/win-x64/TallyExplorer.sourcelink.json
